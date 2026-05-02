@@ -11,4 +11,3 @@ jobs:
       node_versions: "[\"16.x\", \"18.x\", \"20.x\", \"22.x\"]"
       package_manager: yarn
       test_command: test
-
